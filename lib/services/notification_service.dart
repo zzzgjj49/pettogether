@@ -259,6 +259,7 @@ class NotificationService {
     AuthorizationStatus.notDetermined =>
       NotificationPermissionState.notDetermined,
     AuthorizationStatus.denied => NotificationPermissionState.denied,
+    AuthorizationStatus.deniedPermanently => NotificationPermissionState.denied,
     AuthorizationStatus.authorized => NotificationPermissionState.authorized,
     AuthorizationStatus.provisional => NotificationPermissionState.provisional,
   };
